@@ -1,0 +1,8 @@
+<!-- templates/appointments/cancel.html -->
+<h3>Cancel Appointment</h3>
+<form method="post">
+  {% csrf_token %}
+  <label>Reason (optional)</label>
+  <input type="text" name="reason" />
+  <button type="submit">Cancel</button>
+</form>

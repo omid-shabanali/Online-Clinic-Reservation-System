@@ -1,0 +1,36 @@
+<h3>Book Appointment</h3>
+
+<form method="get">
+  <label>Filter by Doctor</label>
+  <select name="doctor" onchange="this.form.submit()">
+    <option value="">All</option>
+    {% for d in doctors %}
+      <option value="{{ d.id }}" {% if request.GET.doctor == d.id|stringformat:"s" %}selected{% endif %}>
+        Dr. {{ d.user.username }} ({{ d.specialty.name }})
+      </option>
+    {% endfor %}
+  </select>
+</form>
+
+<h4>Available Slots</h4>
+{% if slots %}
+  <ul>
+    {% for s in slots %}
+      <li>
+        Dr. {{ s.doctor.user.username }} |
+        {{ s.start_time }} - {{ s.end_time }}
+        <form method="post" style="display:inline;">
+          {% csrf_token %}
+          <input type="hidden" name="slot_id" value="{{ s.id }}">
+          <button type="submit">Book</button>
+        </form>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>No free slots</p>
+{% endif %}
+
+{% for message in messages %}
+  <div>{{ message }}</div>
+{% endfor %}
