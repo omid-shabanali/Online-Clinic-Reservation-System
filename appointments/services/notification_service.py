@@ -1,5 +1,10 @@
 def send_appointment_reminder(appointment):
-    print(f"Reminder: Appointment with Dr.{appointment.doctor.user.username} at {appointment.slot.start_time}")
+    """
+    Sends a reminder notification to the patient about their upcoming appointment.
+    Currently implemented as a simple console print.
+    """
+    patient_user = appointment.patient.user
+    doctor_user = appointment.doctor.user
+    slot_time = appointment.slot.start_time.strftime("%Y-%m-%d %H:%M")
 
-def send_generic(user, message: str):
-    print(f"Notify {user.username}: {message}")
+    print(f"Reminder: {patient_user.username}, you have an appointment with Dr. {doctor_user.username} at {slot_time}.")

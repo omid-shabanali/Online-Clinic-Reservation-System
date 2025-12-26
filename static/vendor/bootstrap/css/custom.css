@@ -1,0 +1,8 @@
+body {
+  padding-top: 70px;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link {
+  color: white !important;
+}

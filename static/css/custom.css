@@ -1,0 +1,29 @@
+body {
+  padding-top: 70px;
+}
+
+
+.navbar-dark .navbar-brand h2,
+.navbar-dark .nav-link {
+  color: white !important;
+}
+
+
+.background-header .navbar-brand h2,
+.background-header .navbar-nav a.nav-link {
+  color: white !important;
+}
+
+
+.navbar-dark .nav-link:hover,
+.navbar-dark .nav-link:focus,
+.navbar-dark .nav-link.active,
+.navbar-dark .nav-link.show,
+.navbar-dark .show > .nav-link,
+.background-header .navbar-nav .nav-link:hover,
+.background-header .navbar-nav .active > .nav-link,
+.background-header .navbar-nav .nav-link.active,
+.background-header .navbar-nav .nav-link.show,
+.background-header .navbar-nav .show > .nav-link {
+  color: #f48840 !important;
+}
