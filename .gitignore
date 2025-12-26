@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / Editor files (PyCharm / VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Django database & local files
+db.sqlite3
+db.sqlite3-journal
+*.log
+
+# User uploaded media & static collection (if collected separately)
+media/
+staticfiles/
+
+
+# Environment variables / secrets (if you add a .env file later)
+.env
+.env.*
+!.env.example
+
+# OS generated files
+Thumbs.db
+Desktop.ini
